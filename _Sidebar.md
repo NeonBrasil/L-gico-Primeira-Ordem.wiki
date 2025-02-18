@@ -1,0 +1,1 @@
+[Regras de pesquisa](https://github.com/NeonBrasil/L-gico-Primeira-Ordem/wiki/Regras-em-a%C3%A7%C3%A3o)
